@@ -19,6 +19,9 @@
 # debug
 npm-debug.log*
 
+# lockfile (not needed for apps committed without node_modules)
+package-lock.json
+
 # typescript
 tsconfig.tsbuildinfo
 
