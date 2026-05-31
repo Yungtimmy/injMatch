@@ -19,6 +19,9 @@
 # debug
 npm-debug.log*
 
+# typescript
+tsconfig.tsbuildinfo
+
 # rust
 contracts/target/
 contracts/**/*.wasm
